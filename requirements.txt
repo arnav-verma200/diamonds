@@ -1,0 +1,9 @@
+joblib
+numpy
+dotenv
+requests
+os
+pandas
+sklearn
+kagglehub
+matplotlib
